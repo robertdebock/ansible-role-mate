@@ -7,8 +7,10 @@ _mate_packages:
   RedHat:
     - "@mate-desktop"
     - NetworkManager
+  # The MATE pattern does not pull in the D-Bus daemon that mate-session needs.
   Suse:
     - patterns-mate-mate
+    - dbus-1-daemon
 
 mate_packages: "{{ _mate_packages[ansible_facts['os_family']] }}"
 
