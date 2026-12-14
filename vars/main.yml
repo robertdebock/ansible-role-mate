@@ -2,6 +2,9 @@
 # vars file for mate
 
 _mate_packages:
+  # `mate` is a package group.
+  Archlinux:
+    - mate
   Debian:
     - mate-desktop-environment
   RedHat:
